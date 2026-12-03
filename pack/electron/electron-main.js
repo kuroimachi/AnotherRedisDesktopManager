@@ -34,11 +34,6 @@ process.on('uncaughtException', (err, origin) => {
   process.exit();
 });
 
-// auto update
-if (APP_ENV === 'production') {
-  require('./update')();
-}
-
 function createWindow() {
   // get last win stage
   const lastWinStage = winState.getLastState();

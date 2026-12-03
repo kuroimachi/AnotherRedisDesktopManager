@@ -74,24 +74,9 @@ const de = {
     exact_search: 'Exakte Suche',
     enter_to_exec: 'Enter drücken um Kommando auszuführen, Hoch - Runter zum wechseln der Historie',
     pre_version: 'Version',
-    manual_update: 'Handbuch-Download',
     retry_too_many_times: 'Zu viele Versuche, die Verbindung wieder herzustellen. Bitte überprüfen Sie den Server-Status',
     key_to_search: 'Schlüsselwort-Suche',
     search_connection: 'Verbindung suchen',
-    begin_update: 'Aktualisierung',
-    ignore_this_version: 'Ignoriere diese Version',
-    check_update: 'Aktualisierung prüfen',
-    update_checking: 'Nach Updates suchen ...',
-    update_available: 'Neue Version gefunden',
-    update_not_available: 'Ihre App ist auf dem neuesten Stand',
-    update_error: 'Aktualisierung fehlgeschlagen',
-    update_downloading: 'Herunterladen ...',
-    update_download_progress: 'Download Fortschritt',
-    update_downloaded: 'Update Download abgeschlossen, bitte starten Sie Ihre App neu.\
-    [Tips]: Wenn Sie Windows verwenden, warten Sie nach dem Schließen der App darauf, dass das Desktopsymbol auf einen normalen Zustand (ca. 10 Sekunden) aktualisiert wird, und öffnen Sie es dann erneut',
-    mac_not_support_auto_update: 'Mac unterstützt keine automatische Aktualisierung, bitte manuell <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">herunterladen</a> und neu installieren,\
-    or ausführen <br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️Wenn es für Sie nützlich ist, können Sie über den <a href="https://apps.apple.com/app/id1516451072">AppStore</a> sponsern, und der AppStore aktualisiert es automatisch für Sie.',
     font_family: 'Schrift familie',
     font_faq_title: 'Anweisungen zum Einstellen der Schriftart',
     font_faq: '1. Mehrere Schriftarten können eingestellt werden<br>\

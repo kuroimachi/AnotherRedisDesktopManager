@@ -121,8 +121,6 @@
         <div class="current-version">
           <a href="###" @click.stop.prevent="showHotkeys">{{ $t('message.hotkey') }}</a>
           <a href="###" @click.stop.prevent="clearCache">{{ $t('message.clear_cache') }}</a>
-          <a href="###" @click.stop.prevent="checkUpdate">{{ $t('message.check_update') }}</a>
-          <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">{{ $t('message.manual_update') }}</a>
           <a href="https://github.com/qishibo/AnotherRedisDesktopManager/">{{ $t('message.project_home') }}</a>
         </div>
       </el-card>
@@ -271,14 +269,6 @@ export default {
       connections = this.$util.base64Encode(JSON.stringify(connections));
       this.$util.createAndDownloadFile('connections.ano', connections);
       this.visible = false;
-    },
-    checkUpdate() {
-      this.$message.info({
-        message: `${this.$t('message.update_checking')}`,
-        duration: 1500,
-      });
-
-      this.$bus.$emit('update-check', true);
     },
     bindGetAllFonts() {
       ipcRenderer.on('send-all-fonts', (event, fonts) => {

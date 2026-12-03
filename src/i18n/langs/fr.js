@@ -74,24 +74,9 @@ const fr = {
     exact_search: 'Recherche exacte',
     enter_to_exec: 'Appuyez sur la touche Entrée pour les commandes d\'exécution, sur les touches haut et bas pour passer à l\'historique',
     pre_version: 'Version',
-    manual_update: 'Téléchargement de la notice',
     retry_too_many_times: 'Trop de tentatives pour se reconnecter. Veuillez vérifier l\'état du serveur',
     key_to_search: 'Mot-clé de recherche',
     search_connection: 'Rechercher une connexion',
-    begin_update: 'Mise à jour',
-    ignore_this_version: 'Ignorer cette version',
-    check_update: 'Vérifier la mise à jour',
-    update_checking: 'Vérification des mises à jour, patientez...',
-    update_available: 'Nouvelle version trouvée',
-    update_not_available: 'Votre application est à jour',
-    update_error: 'Mise à jour échouée',
-    update_downloading: 'Téléchargement...',
-    update_download_progress: 'Téléchargement en cours',
-    update_downloaded: 'Téléchargement de la mise à jour terminé, redémarrez l\'application s\'il vous plaît.\
-    [Tips]: Si vous utilisez Windows, après avoir fermé l\'application, attendez que l\'icône du bureau soit actualisée à un état normal (environ 10 secondes), puis vous pouvez la rouvrir',
-    mac_not_support_auto_update: 'Les Mac ne supportent pas les mises à jour automatique, vous pouvez <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">télécharger</a> et réinstaller manuellement,\
-    ou lancer <br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️si cela vous est utile, vous pouvez sponsoriser via l\'<a href="https://apps.apple.com/app/id1516451072">AppStore</a>, et l\'AppStore le mettra automatiquement à jour pour vous.',
     font_family: 'Famille de polices',
     font_faq_title: 'Instructions de configuration de polices',
     font_faq: '1. Plusieurs polices peuvent être paramétrées<br>\

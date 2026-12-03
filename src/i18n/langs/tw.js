@@ -74,24 +74,9 @@ const tw = {
     exact_search: '精確搜尋',
     enter_to_exec: '輸入 Redis 指令後，按 Enter 鍵執行，上下鍵切換指令歷史紀錄',
     pre_version: '目前版本',
-    manual_update: '手動下載',
     retry_too_many_times: '嘗試重連次數過多，請檢查伺服器狀態',
     key_to_search: '輸入關鍵字搜尋',
     search_connection: '搜尋連接',
-    begin_update: '更新',
-    ignore_this_version: '忽略此版本',
-    check_update: '檢查更新',
-    update_checking: '檢查更新中, 請稍後...',
-    update_available: '發現新版本',
-    update_not_available: '目前為最新版本',
-    update_error: '更新失敗',
-    update_downloading: '下載中...',
-    update_download_progress: '下載進度',
-    update_downloaded: '更新下載完成，重啟用戶端生效.\
-    [Tips]: 如果您使用的是Windows，請在關閉應用程序後等待桌面圖標刷新到正常狀態（大約10秒），然後重新打開',
-    mac_not_support_auto_update: 'Mac 暫時不支援自動更新，請手動<a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">下載</a>後重新安裝，\
-    或者執行<br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️如果對您有用，您可以通過<a href="https://apps.apple.com/app/id1516451072">AppStore</a>贊助，AppStore會自動為您更新。',
     font_family: '字體選擇',
     font_faq_title: '字體設定說明',
     font_faq: '1. 可以設定多個字體<br>2. 字體選擇是有分先後順序的，建議首先選擇英文字體，然後再選擇中文字體<br>\

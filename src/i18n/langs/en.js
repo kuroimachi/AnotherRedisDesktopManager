@@ -77,24 +77,9 @@ const en = {
     exact_search: 'Exact Search',
     enter_to_exec: 'Press Enter To Exec Commands, Up and Down To Switch History',
     pre_version: 'Version',
-    manual_update: 'Manual Download',
     retry_too_many_times: 'Too Many Attempts To Reconnect. Please Check The Server Status',
     key_to_search: 'Keyword Search',
     search_connection: 'Search Connection',
-    begin_update: 'Update',
-    ignore_this_version: 'Ignore this version',
-    check_update: 'Check Update',
-    update_checking: 'Checking For Updates, Wait A Moment...',
-    update_available: 'New Version Found',
-    update_not_available: 'Your version is up to date',
-    update_error: 'Update Failed',
-    update_downloading: 'Downloading...',
-    update_download_progress: 'Download Progress',
-    update_downloaded: 'Update Download Completed, Restart Your App Please.\
-    [Tips]: If you are using Windows, after closing the app, waiting the desktop icon to refresh to a normal state(about 10 seconds), and then you can reopen it',
-    mac_not_support_auto_update: 'Mac Does Not Support Automatic Update, Please Manually <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">Download</a> And Reinstall,\
-    Or Run <br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️if it\'s useful to you ,you can sponsor through <a href="https://apps.apple.com/app/id1516451072">AppStore</a>, and AppStore will automatically update it for you.',
     font_family: 'Font Family',
     font_faq_title: 'Font Setting Instructions',
     font_faq: '1. Multiple fonts can be set<br>\

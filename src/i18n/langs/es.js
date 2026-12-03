@@ -74,24 +74,9 @@ const es = {
     exact_search: 'Búsqueda exacta',
     enter_to_exec: 'Presione Enter para ejecutar comandos, arriba y abajo para cambiar el historial',
     pre_version: 'Versión',
-    manual_update: 'Descarga Manual',
     retry_too_many_times: 'Demasiados intentos de reconexión. Verifique el estado del servidor',
     key_to_search: 'Búsqueda por palabra clave',
     search_connection: 'Conexión de búsqueda',
-    begin_update: 'Actualizar',
-    ignore_this_version: 'Ignorar esta versión',
-    check_update: 'Comprobar actualizaciones',
-    update_checking: 'Comprobando actualizaciones, espere un momento...',
-    update_available: 'Nueva Versión Encontrada',
-    update_not_available: 'Tu versión está actualizada',
-    update_error: 'Actualización Fallida',
-    update_downloading: 'Descargando...',
-    update_download_progress: 'Progreso de la descarga',
-    update_downloaded: 'Descarga de actualización completada, por favor, reinicia la aplicaicón.\
-    [Consejo]: Si está utilizando Windows, después de cerrar la aplicación, espere que el ícono del escritorio se actualice a un estado normal (alrededor de 10 segundos) y luego puede volver a abrirlo',
-    mac_not_support_auto_update: 'Mac no soporte actualizaciones automáticas. Manualmente puede <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">Descargarla</a> y reinstalarla,\
-    o ejecute <br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️si es útil para ti, puedes patronizarnos a través de <a href="https://apps.apple.com/app/id1516451072">AppStore</a>, y AppStore lo actualizará automáticamente por usted.',
     font_family: 'Familia de la Fuente',
     font_faq_title: 'Instrucciones Ajuste Fuente',
     font_faq: '1. Se pueden configurar varias fuentes<br>\

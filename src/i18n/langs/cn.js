@@ -77,24 +77,9 @@ const cn = {
     exact_search: '精确搜索',
     enter_to_exec: '输入Redis命令后，按Enter键执行，上下键切换历史',
     pre_version: '当前版本',
-    manual_update: '手动下载',
     retry_too_many_times: '尝试重连次数过多，请检查Server状态',
     key_to_search: '输入关键字搜索',
     search_connection: '搜索链接',
-    begin_update: '更新',
-    ignore_this_version: '忽略该版本',
-    check_update: '检查更新',
-    update_checking: '检查更新中, 请稍后...',
-    update_available: '发现新版本',
-    update_not_available: '当前为最新版本',
-    update_error: '更新失败',
-    update_downloading: '下载中...',
-    update_download_progress: '下载进度',
-    update_downloaded: '更新下载完成，重启客户端生效.\
-    [Tips]: 如果您使用的是Windows，关闭软件后，请等待桌面图标刷新到正常状态(约10秒)，然后再重新打开即可',
-    mac_not_support_auto_update: 'Mac暂时不支持自动更新，请手动<a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">下载</a>后重新安装，\
-    或者执行<br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️如果您觉得好用，可以通过<a href="https://apps.apple.com/app/id1516451072">AppStore</a>赞助，并由AppStore帮您自动更新',
     font_family: '字体选择',
     font_faq_title: '字体设置说明',
     font_faq: '1. 可以设置多个字体<br>2. 字体选择是有序的，建议首先选择英文字体，然后再选择中文字体<br>\

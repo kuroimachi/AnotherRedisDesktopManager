@@ -74,24 +74,9 @@ const ru = {
     exact_search: 'Точный поиск',
     enter_to_exec: 'После ввода команды Redis нажмите клавишу Enter для выполнения, клавиши вверх и вниз для переключения истории команд',
     pre_version: 'Версия',
-    manual_update: 'Страница для скачивания',
     retry_too_many_times: 'Слишком много попыток переподключения. Пожалуйста, проверьте состояние сервера',
     key_to_search: 'Поиск по ключевым словам',
     search_connection: 'Поиск соединения',
-    begin_update: 'Обновить',
-    ignore_this_version: 'Игнорировать эту версию',
-    check_update: 'Проверить обновление',
-    update_checking: 'Проверка обновлений, пожалуйста, подождите...',
-    update_available: 'Найдена новая версия',
-    update_not_available: 'У Вас последняя версия приложения',
-    update_error: 'Обновление не удалось',
-    update_downloading: 'Загрузка...',
-    update_download_progress: 'Прогресс загрузки',
-    update_downloaded: 'Обновление завершено, перезапустите приложение, пожалуйста.\
-    [Tips]: Если вы используете Windows, после закрытия приложения дождитесь обновления значка на рабочем столе до нормального состояния (около 10 секунд), а затем вы можете снова его открыть',
-    mac_not_support_auto_update: 'Mac не поддерживает автоматическое обновление, <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">скачайте</a> и переустановите приложение вручную,\
-    Или выполните комманду <br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️Если это полезно для вас, вы можете спонсировать через <a href="https://apps.apple.com/app/id1516451072">AppStore</a>, и AppStore автоматически обновит его для вас.',
     font_family: 'Семейство шрифтов',
     font_faq_title: 'Инструкции по настройке шрифта',
     font_faq: '1. Можно установить несколько шрифтов.<br>\

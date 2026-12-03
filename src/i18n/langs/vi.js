@@ -74,24 +74,9 @@ const vi = {
     exact_search: 'Tìm kiếm chính xác',
     enter_to_exec: 'Nhấn Enter để thực thi lệnh, Lên và Xuống để chuyển đổi lịch sử',
     pre_version: 'Phiên bản',
-    manual_update: 'Tải xuống thủ công',
     retry_too_many_times: 'Quá nhiều lần thử kết nối lại. Vui lòng kiểm tra trạng thái máy chủ',
     key_to_search: 'Tìm kiếm từ khóa',
     search_connection: 'Tìm kiếm kết nối',
-    begin_update: 'Cập nhật',
-    ignore_this_version: 'Bỏ qua phiên bản này',
-    check_update: 'Kiểm tra cập nhật',
-    update_checking: 'Đang kiểm tra cập nhật, vui lòng đợi...',
-    update_available: 'Đã tìm thấy phiên bản mới',
-    update_not_available: 'Phiên bản của bạn đã được cập nhật',
-    update_error: 'Cập nhật thất bại',
-    update_downloading: 'Đang tải xuống...',
-    update_download_progress: 'Tiến trình tải xuống',
-    update_downloaded: 'Tải xuống bản cập nhật hoàn tất, vui lòng khởi động lại ứng dụng của bạn.\
-    [Mẹo]: Nếu bạn đang sử dụng Windows, sau khi đóng ứng dụng, hãy đợi biểu tượng trên màn hình làm mới về trạng thái bình thường (khoảng 10 giây), sau đó bạn có thể mở lại',
-    mac_not_support_auto_update: 'Mac không hỗ trợ cập nhật tự động, vui lòng <a href="https://github.com/qishibo/AnotherRedisDesktopManager/releases">tải xuống</a> và cài đặt lại thủ công,\
-    hoặc chạy <br><code>brew reinstall --cask another-redis-desktop-manager </code>\
-    <br><hr><br>❤️nếu nó hữu ích cho bạn, bạn có thể tài trợ thông qua <a href="https://apps.apple.com/app/id1516451072">AppStore</a>, và AppStore sẽ tự động cập nhật cho bạn.',
     font_family: 'Phông chữ',
     font_faq_title: 'Hướng dẫn cài đặt phông chữ',
     font_faq: '1. Có thể đặt nhiều phông chữ<br>\

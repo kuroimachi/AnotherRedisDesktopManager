@@ -6,7 +6,6 @@
   "private": true,
   "main": "electron-main.js",
   "dependencies": {
-    "electron-updater": "4.6.5",
     "font-list": "^1.4.5"
   },
   "repository": "github:qishibo/AnotherRedisDesktopManager",
@@ -26,12 +25,6 @@
       "!static/css/*.map",
       "!*.map"
     ],
-    "publish": [{
-      "provider": "github",
-      "owner": "qishibo",
-      "repo": "AnotherRedisDesktopManager",
-      "releaseType": "prerelease"
-    }],
     "win": {
       "icon": "icons/icon.ico",
       "target": [
