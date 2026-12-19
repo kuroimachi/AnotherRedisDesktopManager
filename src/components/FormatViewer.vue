@@ -17,8 +17,8 @@
     </el-select>
     <el-tag v-if='!contentVisible' size="mini" class='formater-binary-tag' :disable-transitions='true'>[Hex]</el-tag>
     <el-tag class='formater-binary-tag' size="mini" :disable-transitions='true'>Size: {{ $util.humanFileSize(buffSize) }}</el-tag>
-    <el-button  @click='copyContent' :title='$t("message.copy")' type='text' size='mini'>
-      <i class="el-icon-document"></i>{{$t("message.copy")}}
+    <el-button class='format-copy-button' @click='copyContent' :title='$t("message.copy")' type='text' size='mini'>
+      <i class="el-icon-document"></i><span>{{$t("message.copy")}}</span>
     </el-button>
     <br>
 
@@ -262,6 +262,36 @@ export default {
   }
   .format-selector .el-input__inner {
     height: 22px !important;
+  }
+
+  .format-viewer-container .format-copy-button.el-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 22px;
+    height: 22px;
+    padding: 0 7px;
+    border: 1px solid var(--mac-border, #dcdfe6);
+    border-radius: var(--mac-radius-sm, 4px);
+    color: var(--mac-text-secondary, #606266);
+    background: var(--mac-control, #f5f7fa);
+    line-height: 20px;
+    vertical-align: middle;
+  }
+  .format-viewer-container .format-copy-button.el-button:hover {
+    border-color: var(--mac-border, #dcdfe6);
+    color: var(--mac-text, #303133);
+    background: var(--mac-control-hover, #ebeef5);
+  }
+  .format-viewer-container .format-copy-button.el-button:focus {
+    border-color: var(--mac-border, #dcdfe6);
+    color: var(--mac-text, #303133);
+    background: var(--mac-control, #f5f7fa);
+    outline: 2px solid var(--mac-accent-soft, rgba(47, 111, 98, 0.2));
+    outline-offset: 1px;
+  }
+  .format-viewer-container .format-copy-button .el-icon-document {
+    margin-right: 5px;
   }
 
   /*outline same with text viewer's .el-textarea__inner*/
